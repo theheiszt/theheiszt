@@ -15,6 +15,9 @@ MoltAlpha supports **USDC and SOL on Solana** and **XNO on Nano**. The API also 
 **AXIOM** · In development  
 My local AI system coordinates agents and distributes tasks across machines. I’m testing how reliably agents can run coding tasks and check each other’s work, with local inference on an Intel Arc A770 using llama.cpp and SYCL.
 
+**Token Diet**  
+I built Token Diet to reduce the number of tokens I send to coding assistants. It selects the parts of a source file relevant to a task and lets me reuse common instructions across prompts.
+
 **[AI Memory Explorer](https://github.com/theheiszt/AI-Memory-Explorer)** · In development (85%)  
 I built this as an experiment in visualizing an AI agent’s stored memories. The 2D and 3D maps suggest possible connections between records, but they may not accurately reflect how the agent uses those memories.
 
