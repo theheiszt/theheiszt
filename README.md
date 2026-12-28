@@ -16,7 +16,7 @@ MoltAlpha supports **USDC and SOL on Solana** and **XNO on Nano**. The API also 
 My local AI system coordinates agents and distributes tasks across machines. I’m testing how reliably agents can run coding tasks and check each other’s work, with local inference on an Intel Arc A770 using llama.cpp and SYCL.
 
 **[AI Memory Explorer](https://github.com/theheiszt/AI-Memory-Explorer)** · In development (85%)  
-A desktop and web app for exploring what AI agents remember. Interactive 2D and 3D maps show how memories cluster, and a stream graph shows how they change over time.
+I built this as an experiment in visualizing an AI agent’s stored memories. The 2D and 3D maps suggest possible connections between records, but they may not accurately reflect how the agent uses those memories.
 
 <details>
 <summary>More projects and research</summary>
