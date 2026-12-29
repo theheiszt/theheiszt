@@ -19,6 +19,21 @@ MoltAlpha supports **USDC and SOL on Solana** and **XNO on Nano**. The API also 
 **AXIOM** · In development  
 My local AI system coordinates agents and distributes tasks across machines. I’m testing how reliably agents can run coding tasks and check each other’s work, with local inference on an Intel Arc A770 using llama.cpp and SYCL.
 
+<details>
+<summary>View AXIOM screenshots</summary>
+
+**Cluster & Lab**  
+The dashboard shows how work is divided across machines and which containment checks passed.
+
+![AXIOM cluster roles and containment test results](assets/axiom-cluster.webp)
+
+**Business & Ops**  
+This sample daily briefing uses local system data and runs without calling a language model.
+
+![AXIOM business workspace showing a sample venture and its daily briefing](assets/axiom-business.webp)
+
+</details>
+
 **Token Diet**  
 Token Diet runs in the background, using rules to compress the AI’s full context into readable shorthand. The AI can retrieve the original details when needed. I’ve seen about a 45% reduction in token use, especially when working with code that contains redundant whitespace and repeated text.
 
