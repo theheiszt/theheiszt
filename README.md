@@ -26,6 +26,25 @@ Token Diet runs in the background, using rules to compress the AI’s full conte
 I built this as an experiment in visualizing an AI agent’s stored memories. The 2D and 3D maps suggest possible connections between records, but they may not accurately reflect how the agent uses those memories.
 
 <details>
+<summary>View the 3D memory map</summary>
+
+![AI Memory Explorer showing five colour-coded clusters of memory records in 3D](https://raw.githubusercontent.com/theheiszt/AI-Memory-Explorer/main/Screenshot%202026-10-28%20194724.jpg)
+
+</details>
+
+**[D-DART · Py Pix DNA Studio](https://github.com/theheiszt/DDART-Decentralized-Digital-Art-Render-Token)**  
+I built a Python pixel art editor that lets artists check whether the pixels in a piece still match its saved fingerprint.
+
+<details>
+<summary>View the pixel editor and DNA Inspector</summary>
+
+![Py Pix DNA Studio with geometric pixel art on the canvas and colour controls on the right](https://raw.githubusercontent.com/theheiszt/DDART-Decentralized-Digital-Art-Render-Token/main/docs/screenshots/py_pix_dna_studio_easel.png)
+
+![DNA Inspector showing the artwork preview, fingerprints and verification result](https://raw.githubusercontent.com/theheiszt/DDART-Decentralized-Digital-Art-Render-Token/main/docs/screenshots/py_pix_dna_studio_dna_inspector.png)
+
+</details>
+
+<details>
 <summary>More projects and research</summary>
 
 - **Gwen** runs a local coding agent with Qwen3-8B that can retry failed tasks.
