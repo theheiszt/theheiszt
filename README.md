@@ -1,5 +1,9 @@
 # Andrew Heisz
 
+<p align="center">
+  <img src="header.svg" width="100%" alt="Andrew | @theheiszt — Full-Stack Engineer, Web Dev, AI Systems and MCP Architect. Open for opportunities." />
+</p>
+
 I build software for AI agents, web applications, and the electronics on my workbench. My current focus is getting local models to work together, remember past work, and use real tools.
 
 ## [MoltAlpha](https://www.moltalpha.dev) · Released (100%)
